@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Store</title>
+  <link rel="stylesheet" href="e.css">
+</head>
+<body>
+  <header>
+    <h1>Fashion Store</h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/sell">Sell Items</a>
+      <a href="/cart">Cart</a>
+    </nav>
+  </header>
+  <main>
+    <section id="product-list">
+      <h2>Available Clothing Items</h2>
+      <div id="products"></div>
+    </section>
+    <section id="add-product">
+      <h2>Sell Your Item</h2>
+      <form id="addProductForm">
+        <input type="text" id="name" placeholder="Item Name" required>
+        <input type="number" id="price" placeholder="Price" required>
+        <button type="submit">Add Item</button>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
